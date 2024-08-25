@@ -8,4 +8,4 @@ In our implementation, we focus on the following grant types:
 - **Password Grant:** Suitable for first-party clients where the client application is highly trusted. The user's credentials are exchanged directly for an access token.
 - **Client Credentials Grant:** Used for machine-to-machine (M2M) applications, where there is no user involved. The client uses its own credentials to obtain an access token.
 
-[Next: Obtaining Access Tokens](Access Tokens)
+[Next: Obtaining Access Tokens](AccessTokens)
