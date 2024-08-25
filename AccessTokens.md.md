@@ -1,5 +1,6 @@
 # Obtaining Access Tokens
 
+
 ## 1. Authorization Code Grant Flow
 
 1. **Redirect User to Authorization Server:** The user is redirected to the authorization server’s `/oauth/authorize` endpoint.
@@ -26,3 +27,15 @@ Content-Type: application/json
 }
 ```
 
+Response:
+
+```json
+{
+    "token_type": "Bearer",
+    "expires_in": 3600,
+    "access_token": "your-access-token",
+    "refresh_token": "your-refresh-token"
+}
+```
+
+[Next: Secured Endpoints](SecuredEndpoints)
