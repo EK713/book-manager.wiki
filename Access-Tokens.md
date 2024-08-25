@@ -38,4 +38,4 @@ Response:
 }
 ```
 
-[Next: Secured Endpoints](SecuredEndpoints)
+[Next: Secured Endpoints](Secured Endpoints)
