@@ -22,4 +22,4 @@ After running migrations, install Passport:
 php artisan passport:install
 ```
 
-[Next: Run Migrations](Run Migrations)
+[Next: Grant Types](GrantTypes)
