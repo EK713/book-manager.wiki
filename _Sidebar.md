@@ -3,4 +3,4 @@
 3. [Obtaining Access Tokens](AccessTokens)
 4. [Using Access Tokens to Access Secured Endpoints](SecuredEndpoints)
 5. [Refreshing Access Tokens](RefreshingAccessTokens)
-6. [Testing with Postman](PostmanTesting)
+6. [Testing with Postman](PostmanTest)
