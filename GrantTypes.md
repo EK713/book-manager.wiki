@@ -1,6 +1,6 @@
 
 
-# OAuth 2.0 Grant Types
+# 2. OAuth 2.0 Grant Types
 
 In our implementation, we focus on the following grant types:
 
